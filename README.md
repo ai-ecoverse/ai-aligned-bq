@@ -149,8 +149,13 @@ shellcheck executable_bq install.sh test.sh
 
 Part of the **[AI Ecoverse](https://github.com/ai-ecoverse/.github)**:
 
-- **[ai-aligned-git](https://github.com/ai-ecoverse/ai-aligned-git)** — git wrapper for safe staging + proper AI attribution
-- **[ai-aligned-gh](https://github.com/ai-ecoverse/ai-aligned-gh)** — GitHub CLI wrapper for proper AI attribution
+- **[ai-aligned-git](https://github.com/ai-ecoverse/ai-aligned-git)** — Git wrapper: no `git add .` for agents, and their commits are attributed
+- **[ai-aligned-gh](https://github.com/ai-ecoverse/ai-aligned-gh)** — GitHub CLI wrapper: agent actions show up as as-a-bot[bot] on your behalf
+- **[ai-aligned-zsh](https://github.com/ai-ecoverse/ai-aligned-zsh)** — a zsh that parses bash the way agents expect
+- **[ai-aligned-pkill](https://github.com/ai-ecoverse/ai-aligned-pkill)** — GNU-semantics pkill and pgrep for agents on macOS
+- **[ai-aligned-xcode](https://github.com/ai-ecoverse/ai-aligned-xcode)** — Xcode toolchain shim: one simulator per agent, budgeted builds
+- **[ai-aligned-chrome](https://github.com/ai-ecoverse/ai-aligned-chrome)** — keeps test browsers out of the macOS login keychain
+- **[ai-aligned-wrangler](https://github.com/ai-ecoverse/ai-aligned-wrangler)** — steers agents from wrangler to the cf CLI
 - **[am-i-ai](https://github.com/ai-ecoverse/am-i-ai)** — shared AI detection library (powers this tool)
 - **[yolo](https://github.com/ai-ecoverse/yolo)** — AI CLI launcher with worktree isolation
 
